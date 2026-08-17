@@ -69,13 +69,6 @@ Data Scientist and MS Computer Science student building predictive models, produ
   <img src="https://img.shields.io/badge/OCI%202025-Certified%20Generative%20AI%20Professional-C74634?style=flat&logo=oracle&logoColor=white" />
 </p>
 
-## 📊 GitHub stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saadhvik&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saadhvik&layout=compact&theme=default&hide_border=true" />
-</p>
-
 ## 📫 Connect
 
 <p align="left">
