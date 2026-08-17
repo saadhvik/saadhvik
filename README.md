@@ -1,6 +1,20 @@
-I'm a Data Scientist and MS Computer Science student at the University of Cincinnati, building predictive models, production ML pipelines, and stakeholder-facing analytics from large, multi-source datasets. My background spans physics-simulation surrogate modeling, procurement analytics, and hyperspectral imaging research, with 2 patents and 3 publications along the way. I work mainly in Python, SQL, and PyTorch, and care about pipelines that hold up past the notebook.
+<p align="center">
+  <img src="./assets/banner.svg" alt="Venkata Krishna Saadhvik Muddana" width="100%"/>
+</p>
 
-## What I work on
+<h1 align="center">Hi, I'm Saadhvik 👋</h1>
+
+<p align="center">
+Data Scientist and MS Computer Science student building predictive models, production ML pipelines, and stakeholder-facing analytics from large, multi-source datasets. My background spans physics-simulation surrogate modeling, procurement analytics, and hyperspectral imaging research — with 2 patents and 3 publications along the way.
+</p>
+
+- 🔭 Currently a **Research Assistant at the University of Cincinnati**, building PyTorch/scikit-learn surrogate models for large-scale physics simulations
+- 💼 Previously **Data Scientist & Engineer at Infosys**, shipping ETL pipelines and GPT-4/LangChain extraction workflows across 30+ data sources
+- 🔬 3 publications and 2 patents in hyperspectral imaging and ML
+- 🌱 Currently deepening MLOps and GenAI/RAG systems work
+- 📫 Reach me at [muddanvk@mail.uc.edu](mailto:muddanvk@mail.uc.edu) or [LinkedIn](https://linkedin.com/in/venkatakrishnasaadhvikmuddana)
+
+## 🚀 What I work on
 
 - **Surrogate modeling for physics simulations** (University of Cincinnati) — PyTorch/scikit-learn models that replace 8-hour simulation runs with sub-second predictions, screening 85% of candidate designs before full analysis.
 - **Procurement & vendor analytics at scale** (Infosys) — ETL pipelines on AWS S3/Parquet ingesting 30+ APIs and file sources, plus GPT-4/LangChain extraction workflows that turn unstructured procurement documents into structured, versioned features.
@@ -8,19 +22,63 @@ I'm a Data Scientist and MS Computer Science student at the University of Cincin
 - **Self-serve analytics platform** ([NorthPeak](https://github.com/saadhvik/northpeak-analytics-platform)) — a dbt/Kimball warehouse over 3.3M+ e-commerce records with a governed metric dictionary, 73 dbt tests, 25 Great Expectations checks, and Dagster orchestration.
 - **Causal marketing attribution** ([Streamly](https://github.com/saadhvik/streamly-growth-platform)) — Shapley-value multi-touch attribution validated against a known ground truth, recovering true channel importance with 82% less error than last-touch.
 
-## Publications
+## 📌 Pinned projects
+
+<p align="left">
+  <a href="https://github.com/saadhvik/northpeak-analytics-platform"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=northpeak-analytics-platform&theme=default" /></a>
+  <a href="https://github.com/saadhvik/streamly-growth-platform"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=streamly-growth-platform&theme=default" /></a>
+  <br/>
+  <a href="https://github.com/saadhvik/portfolio"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=portfolio&theme=default" /></a>
+</p>
+
+## 🛠️ Skills
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-006ACC?style=flat" />
+  <br/>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/GPT--4-412991?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+</p>
+
+## 📄 Publications
 
 - Muddana, V.K.S., et al. "Efficient Hyperspectral Image Classification of the Krishna River Basin in Andhra Pradesh Using Hybrid Ensemble Learning Models." *Optica Imaging Congress*, 2025. [Link](https://opg.optica.org/abstract.cfm?uri=3D-2025-3Tu3A.5)
 - Muddana, V.K.S., et al. "Hyperspectral Image Classification with Deep Learning: Unleashed by Feature Selection and Extraction." *Innovations in Computer Science and Engineering*, Springer Nature, 2025. [Link](https://link.springer.com/chapter/10.1007/978-3-031-78925-0_40)
 - Muddana, V.K.S., et al. "Non-Invasive Oral Cancer Detection Using Hyperspectral Imaging and Advanced Spectral Unmixing Models." IEEE, 2024. [Link](https://ieeexplore.ieee.org/document/10837017/)
 
-## Skills
+## 🏅 Certifications
 
-**Languages:** Python, SQL, R
-**ML & DL:** scikit-learn, PyTorch, XGBoost, TensorFlow, statistical modeling, A/B testing, forecasting, feature engineering, SHAP
-**Data:** ETL/ELT, Spark, Databricks, dbt, Snowflake, PostgreSQL, AWS (S3, Lambda)
-**MLOps & GenAI:** MLflow, model/data drift monitoring, Great Expectations, Dagster, GitHub Actions CI/CD, RAG, LangChain, GPT-4
+<p align="left">
+  <img src="https://img.shields.io/badge/OCI%202025-Certified%20Data%20Science%20Professional-C74634?style=flat&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/OCI%202025-Certified%20Generative%20AI%20Professional-C74634?style=flat&logo=oracle&logoColor=white" />
+</p>
 
-## Contact
+## 📊 GitHub stats
 
-[muddanvk@mail.uc.edu](mailto:muddanvk@mail.uc.edu) · [LinkedIn](https://linkedin.com/in/venkatakrishnasaadhvikmuddana)
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saadhvik&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saadhvik&layout=compact&theme=default&hide_border=true" />
+</p>
+
+## 📫 Connect
+
+<p align="left">
+  <a href="mailto:muddanvk@mail.uc.edu"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/venkatakrishnasaadhvikmuddana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+</p>
