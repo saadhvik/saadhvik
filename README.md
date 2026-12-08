@@ -5,19 +5,22 @@
 <h1 align="center">Hi, I'm Saadhvik 👋</h1>
 
 <p align="center">
-Data Scientist and MS Computer Science student building predictive models, production ML pipelines, and stakeholder-facing analytics from large, multi-source datasets. My background spans physics-simulation surrogate modeling, procurement analytics, and hyperspectral imaging research — with 2 patents and 3 publications along the way.
+AI Engineer and MS Computer & Information Science student (University of Cincinnati, May 2027) building LLM workflows, production ML pipelines, and evaluation-first ML systems. My background spans GPT-4/LangChain document extraction at Infosys, physics-simulation surrogate modeling, and hyperspectral imaging research — with 3 publications and 2 patent applications along the way.
 </p>
 
+- 🎯 **Open to full-time AI Engineer / ML Engineer roles starting June 2027**
+- 💼 Previously **Data Scientist & Engineer at Infosys**, shipping GPT-4/LangChain extraction workflows and ETL pipelines across 30+ data sources
 - 🔭 Currently a **Research Assistant at the University of Cincinnati**, building PyTorch/scikit-learn surrogate models for large-scale physics simulations
-- 💼 Previously **Data Scientist & Engineer at Infosys**, shipping ETL pipelines and GPT-4/LangChain extraction workflows across 30+ data sources
-- 🔬 3 publications and 2 patents in hyperspectral imaging and ML
-- 🌱 Currently deepening MLOps and GenAI/RAG systems work
+- 🔬 3 publications and 2 published patent applications in hyperspectral imaging and ML
+- 🌱 Currently deepening LLM evaluation, fine-tuning, and agentic workflows
 - 📫 Reach me at [muddanvk@mail.uc.edu](mailto:muddanvk@mail.uc.edu) or [LinkedIn](https://linkedin.com/in/venkatakrishnasaadhvikmuddana)
 
 ## 🚀 What I work on
 
+- **LLM document extraction at scale** (Infosys) — GPT-4/LangChain extraction workflows that turn unstructured procurement documents into structured, versioned features, fed by ETL pipelines on AWS S3/Parquet ingesting 30+ APIs and file sources.
 - **Surrogate modeling for physics simulations** (University of Cincinnati) — PyTorch/scikit-learn models that replace 8-hour simulation runs with sub-second predictions, screening 85% of candidate designs before full analysis.
-- **Procurement & vendor analytics at scale** (Infosys) — ETL pipelines on AWS S3/Parquet ingesting 30+ APIs and file sources, plus GPT-4/LangChain extraction workflows that turn unstructured procurement documents into structured, versioned features.
+- **Edge model compression** ([Orbit-8](https://github.com/saadhvik/orbit-8)) — a satellite-image CNN compressed 7.5× to a 0.83 MB INT8 ONNX model: 95.7% top-1, 0.76 ms p95 on one CPU core, and 95.9% accuracy retained under simulated radiation bit-flips.
+- **Evaluation-ready synthetic data** ([Contract-to-Cash](https://github.com/saadhvik/contract-to-cash-leakage)) — a byte-reproducible 326K-line billing ledger with five leakage patterns injected at known rates and a quarantined ground truth, so detectors can be scored honestly.
 - **Hyperspectral image classification** (Hispec Lab, SRM University AP) — a production HSI pipeline on EO-1 Hyperion satellite imagery (ENVI correction → endmember detection); benchmarked 25 deep learning and ensemble architectures, with a Stacking LSTM-CNN model outperforming all standalone baselines.
 - **Self-serve analytics platform** ([NorthPeak](https://github.com/saadhvik/northpeak-analytics-platform)) — a dbt/Kimball warehouse over 3.3M+ e-commerce records with a governed metric dictionary, 73 dbt tests, 25 Great Expectations checks, and Dagster orchestration.
 - **Causal marketing attribution** ([Streamly](https://github.com/saadhvik/streamly-growth-platform)) — Shapley-value multi-touch attribution validated against a known ground truth, recovering true channel importance with 82% less error than last-touch.
@@ -25,10 +28,11 @@ Data Scientist and MS Computer Science student building predictive models, produ
 ## 📌 Pinned projects
 
 <p align="left">
+  <a href="https://github.com/saadhvik/orbit-8"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=orbit-8&theme=default" /></a>
+  <a href="https://github.com/saadhvik/contract-to-cash-leakage"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=contract-to-cash-leakage&theme=default" /></a>
+  <br/>
   <a href="https://github.com/saadhvik/northpeak-analytics-platform"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=northpeak-analytics-platform&theme=default" /></a>
   <a href="https://github.com/saadhvik/streamly-growth-platform"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=streamly-growth-platform&theme=default" /></a>
-  <br/>
-  <a href="https://github.com/saadhvik/portfolio"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=portfolio&theme=default" /></a>
 </p>
 
 ## 🛠️ Skills
