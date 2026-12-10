@@ -9,6 +9,7 @@ AI Engineer and MS Computer & Information Science student (University of Cincinn
 </p>
 
 - 🎯 **Open to full-time AI Engineer / ML Engineer roles starting June 2027**
+- 🌐 **Portfolio and case studies: [saadhvik.github.io](https://saadhvik.github.io)**
 - 💼 Previously **Data Scientist & Engineer at Infosys**, shipping GPT-4/LangChain extraction workflows and ETL pipelines across 30+ data sources
 - 🔭 Currently a **Research Assistant at the University of Cincinnati**, building PyTorch/scikit-learn surrogate models for large-scale physics simulations
 - 🔬 3 publications and 2 published patent applications in hyperspectral imaging and ML
@@ -76,6 +77,7 @@ AI Engineer and MS Computer & Information Science student (University of Cincinn
 ## 📫 Connect
 
 <p align="left">
+  <a href="https://saadhvik.github.io"><img src="https://img.shields.io/badge/Portfolio-saadhvik.github.io-1B4332?style=flat&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:muddanvk@mail.uc.edu"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/venkatakrishnasaadhvikmuddana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 </p>
