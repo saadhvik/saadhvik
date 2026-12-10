@@ -28,13 +28,22 @@ AI Engineer and MS Computer & Information Science student (University of Cincinn
 
 ## 📌 Pinned projects
 
-<p align="left">
-  <a href="https://github.com/saadhvik/orbit-8"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=orbit-8&theme=default" /></a>
-  <a href="https://github.com/saadhvik/contract-to-cash-leakage"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=contract-to-cash-leakage&theme=default" /></a>
-  <br/>
-  <a href="https://github.com/saadhvik/northpeak-analytics-platform"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=northpeak-analytics-platform&theme=default" /></a>
-  <a href="https://github.com/saadhvik/streamly-growth-platform"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=saadhvik&repo=streamly-growth-platform&theme=default" /></a>
-</p>
+Case studies with the reasoning behind each: **[saadhvik.github.io](https://saadhvik.github.io)**
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/service-desk-agent"><b>Service Desk Agent</b></a><br/><sub>LangGraph agent on a local LLM with approval-gated tool calls: 0 unauthorized changes across 100 adversarial tickets; 2.4 ms ONNX routing at 0.900 F1.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/ap-three-way-match"><b>AP Three-Way Match</b></a><br/><sub>Invoice match and exception triage with a certified false-approval bound: 0.097% at 95% confidence on 17,861 unseen invoices.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/clinical-trial-match-rag"><b>Clinical Trial Match</b></a><br/><sub>Patient-to-trial retrieval (BM25, dense, RRF, MedCPT re-ranking) on TREC expert labels: +47% nDCG@10 over BM25.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/orbit-8"><b>Orbit-8</b></a><br/><sub>Satellite-image CNN compressed 7.5× to a 0.83 MB INT8 ONNX model: 95.7% top-1, 0.76 ms p95 on one CPU core.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/streamly-growth-platform"><b>Streamly</b></a><br/><sub>Shapley multi-touch attribution validated against known ground truth: 82% less error than last-touch.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/northpeak-analytics-platform"><b>NorthPeak</b></a><br/><sub>Governed self-serve analytics: dbt/Kimball warehouse over 3.3M+ records, 73 dbt tests, Dagster orchestration.</sub></td>
+  </tr>
+</table>
 
 ## 🛠️ Skills
 
