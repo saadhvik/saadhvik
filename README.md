@@ -5,12 +5,12 @@
 <h1 align="center">Hi, I'm Saadhvik 👋</h1>
 
 <p align="center">
-AI Engineer and MS Computer & Information Science student (University of Cincinnati, May 2027) building LLM workflows, production ML pipelines, and evaluation-first ML systems. My background spans GPT-4/LangChain document extraction at Infosys, physics-simulation surrogate modeling, and hyperspectral imaging research — with 3 publications and 2 patent applications along the way.
+AI Engineer and MS Computer & Information Science student (University of Cincinnati, May 2027) building LLM workflows, production ML pipelines, and evaluation-first ML systems. My background spans an internal ML platform at Infosys, physics-simulation surrogate modeling, and hyperspectral imaging research — with 3 publications and 2 patent applications along the way.
 </p>
 
 - 🎯 **Open to full-time AI Engineer / ML Engineer roles starting June 2027**
 - 🌐 **Portfolio and case studies: [saadhvik.github.io](https://saadhvik.github.io)**
-- 💼 Previously **Data Scientist & Engineer at Infosys**, shipping GPT-4/LangChain extraction workflows and ETL pipelines across 30+ data sources
+- 💼 Previously **Data Scientist & Engineer at Infosys**, building an ML platform for corporate data scientists and analyzing large datasets in Spark and Hive to improve technician safety
 - 🔭 Currently a **Research Assistant at the University of Cincinnati**, building PyTorch/scikit-learn surrogate models for large-scale physics simulations
 - 🔬 3 publications and 2 published patent applications in hyperspectral imaging and ML
 - 🌱 Currently deepening LLM evaluation, fine-tuning, and agentic workflows
@@ -18,7 +18,7 @@ AI Engineer and MS Computer & Information Science student (University of Cincinn
 
 ## 🚀 What I work on
 
-- **LLM document extraction at scale** (Infosys) — GPT-4/LangChain extraction workflows that turn unstructured procurement documents into structured, versioned features, fed by ETL pipelines on AWS S3/Parquet ingesting 30+ APIs and file sources.
+- **ML platform for data scientists** (Infosys) — a microservice-based platform giving corporate data scientists H2O, NIA and other tools to build and train models, plus Spark and Hive analysis of large datasets to improve technician safety.
 - **Surrogate modeling for physics simulations** (University of Cincinnati) — PyTorch/scikit-learn models that replace 8-hour simulation runs with sub-second predictions, screening 85% of candidate designs before full analysis.
 - **Edge model compression** ([Orbit-8](https://github.com/saadhvik/orbit-8)) — a satellite-image CNN compressed 7.5× to a 0.83 MB INT8 ONNX model: 95.7% top-1, 0.76 ms p95 on one CPU core, and 95.9% accuracy retained under simulated radiation bit-flips.
 - **Evaluation-ready synthetic data** ([Contract-to-Cash](https://github.com/saadhvik/contract-to-cash-leakage)) — a byte-reproducible 326K-line billing ledger with five leakage patterns injected at known rates and a quarantined ground truth, so detectors can be scored honestly.
@@ -33,7 +33,7 @@ Case studies with the reasoning behind each: **[saadhvik.github.io](https://saad
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/saadhvik/service-desk-agent"><b>Service Desk Agent</b></a><br/><sub>LangGraph agent on a local LLM with approval-gated tool calls: 0 unauthorized changes across 100 adversarial tickets; 2.4 ms ONNX routing at 0.900 F1.</sub></td>
-    <td width="50%" valign="top"><a href="https://github.com/saadhvik/ap-three-way-match"><b>AP Three-Way Match</b></a><br/><sub>Invoice match and exception triage with a certified false-approval bound: 0.097% at 95% confidence on 17,861 unseen invoices.</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/saadhvik/ap-three-way-match"><b>AP Three-Way Match</b></a><br/><sub>Invoice match and exception triage with a certified false-approval bound: 0.156% at 95% confidence on three unseen synthetic datasets.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/saadhvik/clinical-trial-match-rag"><b>Clinical Trial Match</b></a><br/><sub>Patient-to-trial retrieval (BM25, dense, RRF, MedCPT re-ranking) on TREC expert labels: +47% nDCG@10 over BM25.</sub></td>
@@ -64,8 +64,7 @@ Case studies with the reasoning behind each: **[saadhvik.github.io](https://saad
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" />
   <br/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/GPT--4-412991?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 </p>
