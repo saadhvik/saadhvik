@@ -20,6 +20,7 @@ AI Engineer and MS Computer & Information Science student (University of Cincinn
 
 - **ML platform for data scientists** (Infosys) — a microservice-based platform giving corporate data scientists H2O, NIA and other tools to build and train models, plus Spark and Hive analysis of large datasets to improve technician safety.
 - **Surrogate modeling for physics simulations** (University of Cincinnati) — PyTorch/scikit-learn models that replace 8-hour simulation runs with sub-second predictions, screening 85% of candidate designs before full analysis.
+- **Checking AI-written data fixes** ([FixReferee](https://github.com/saadhvik/fixreferee)) — a judge with frozen rules and no AI that tests each proposed fix on real New York taxi files. Of 40 AI-written fixes, 10 were wrong: ordinary dbt tests approved all 10, FixReferee approved none. It sent 22 of the 40 to a person.
 - **Edge model compression** ([Orbit-8](https://github.com/saadhvik/orbit-8)) — a satellite-image CNN compressed 7.5× to a 0.83 MB INT8 ONNX model: 95.7% top-1, 0.76 ms p95 on one CPU core, and 95.9% accuracy retained under simulated radiation bit-flips.
 - **Evaluation-ready synthetic data** ([Contract-to-Cash](https://github.com/saadhvik/contract-to-cash-leakage)) — a byte-reproducible 326K-line billing ledger with five leakage patterns injected at known rates and a quarantined ground truth, so detectors can be scored honestly.
 - **Hyperspectral image classification** (Hispec Lab, SRM University AP) — a production HSI pipeline on EO-1 Hyperion satellite imagery (ENVI correction → endmember detection); benchmarked 25 deep learning and ensemble architectures, with a Stacking LSTM-CNN model outperforming all standalone baselines.
@@ -31,6 +32,9 @@ AI Engineer and MS Computer & Information Science student (University of Cincinn
 Case studies with the reasoning behind each: **[saadhvik.github.io](https://saadhvik.github.io)**
 
 <table>
+  <tr>
+    <td colspan="2" valign="top"><a href="https://github.com/saadhvik/fixreferee"><b>FixReferee</b></a><br/><sub>Can you trust an AI's fix to a data pipeline? Of 40 real AI-written fixes, 10 were wrong. Ordinary dbt tests approved all 10; FixReferee approved none and sent 22 of the 40 to a person. Live on AWS, with Power BI and Tableau reports on 205.8M real NYC taxi trips. <a href="https://d87lriqk1c7mf.cloudfront.net">Judge a fix yourself</a></sub></td>
+  </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/saadhvik/service-desk-agent"><b>Service Desk Agent</b></a><br/><sub>LangGraph agent on a local LLM with approval-gated tool calls: 0 unauthorized changes across 100 adversarial tickets; 2.4 ms ONNX routing at 0.900 F1.</sub></td>
     <td width="50%" valign="top"><a href="https://github.com/saadhvik/ap-three-way-match"><b>AP Three-Way Match</b></a><br/><sub>Invoice match and exception triage with a certified false-approval bound: 0.156% at 95% confidence on three unseen synthetic datasets.</sub></td>
